@@ -1,0 +1,16 @@
+From: security-alert@example-mail.com
+
+Subject: URGENT! Your Bank Account Will Be Blocked
+
+Dear Customer,
+
+Your bank account will be blocked today due to suspicious activity.
+
+To avoid account suspension, verify your account immediately by clicking the link below.
+
+Click here: http://example.com/verify-account
+
+If you fail to verify your account, you may lose access to your banking services.
+
+Thank you,
+Bank Security Team
